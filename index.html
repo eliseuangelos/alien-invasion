@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ALIEN INVASION — The Alien Theme Experience. Alternador de tema web com abdução alienígena cinematográfica, em JavaScript puro.">
+<title>ALIEN INVASION — The Alien Theme Experience</title>
+<link rel="icon" href="assets/icons/alien.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/demo.css">
+</head>
+<body>
+<header class="hero">
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="top">
+      <a class="logo" href="#"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 3C17 3 9 17 11 34c1.6 12 9.5 25 21 27 11.5-2 19.4-15 21-27C55 17 47 3 32 3z" fill="currentColor"/><path d="M15 30c7-3 15 2 16 10-9 1-17-3-16-10zM49 30c-7-3-15 2-16 10 9 1 17-3 16-10z" fill="#030a1c"/></svg><span><b>ALIEN INVASION</b><small>The Alien Theme Experience</small></span></a>
+      <nav aria-label="Principal"><a href="#invasao">A invasão</a><a href="#recursos">Recursos</a><a href="#builder">Builder</a><a href="#instalar">Instalação</a></nav>
+    </div>
+    <h1>SEU SITE FOI INVADIDO.</h1>
+    <p>Uma experiência extraterrestre que transforma completamente a aparência da sua página.</p>
+    <div class="cta"><button class="btn" id="go" onclick="AlienTheme.activate()">EXPERIMENTAR INVASÃO</button><a class="btn o" href="builder.html">PERSONALIZAR MEU TEMA</a></div>
+    <p class="hint">Ou clique no ícone alienígena no canto da tela. ESC cancela a qualquer momento.</p>
+  </div>
+</header>
+
+<main>
+<section id="proposta"><div class="wrap">
+  <h2>Um alternador de tema que ninguém esquece</h2>
+  <p class="lead">O ALIEN INVASION troca o tema de qualquer página com uma sequência cinematográfica: uma nave percorre o site, abduz cada elemento, entra em sobrecarga e explode. Quando tudo volta, o site é um ambiente escuro, neon e futurista. HTML, CSS e JavaScript puros, prontos para o GitHub Pages.</p>
+</div></section>
+
+<section id="invasao"><div class="wrap">
+  <h2>A invasão em seis fases</h2>
+  <div class="grid">
+    <article class="card"><span class="n">01</span><h3>Alerta</h3><p>Interferência digital e a mensagem SINAL EXTRATERRESTRE DETECTADO.</p></article>
+    <article class="card"><span class="n">02</span><h3>Chegada</h3><p>Uma nave desenhada em SVG desce do topo da página.</p></article>
+    <article class="card"><span class="n">03</span><h3>Raio de abdução</h3><p>Um feixe de energia ilumina o conteúdo e atrai tudo para cima.</p></article>
+    <article class="card"><span class="n">04</span><h3>Abdução</h3><p>A nave percorre a página inteira, rolando junto, e captura cada elemento.</p></article>
+    <article class="card"><span class="n">05</span><h3>Sobrecarga</h3><p>O núcleo falha, as luzes piscam e surge o alerta SOBRECARGA.</p></article>
+    <article class="card"><span class="n">06</span><h3>Restauração</h3><p>Explosão de partículas azuis e o conteúdo volta, já com o tema alienígena.</p></article>
+  </div>
+</div></section>
+
+<section id="recursos"><div class="wrap">
+  <h2>Funcionalidades</h2>
+  <div class="grid">
+    <article class="card"><h3>Nada é apagado</h3><p>Os próprios elementos são animados e restaurados. Formulários e estados ficam intactos.</p></article>
+    <article class="card"><h3>Isolado por Shadow DOM</h3><p>O botão e os efeitos não conflitam com o CSS do seu site.</p></article>
+    <article class="card"><h3>Sem backend</h3><p>Funciona em páginas estáticas e em qualquer domínio, sem dependências.</p></article>
+    <article class="card"><h3>Acessível</h3><p>Teclado, foco visível, aria-live, movimento reduzido e ESC para cancelar.</p></article>
+    <article class="card"><h3>Lembra a escolha</h3><p>Preferência salva no localStorage, por domínio, e totalmente opcional.</p></article>
+    <article class="card"><h3>Configurável</h3><p>Cores, tempos, textos, botão flutuante e seletores a ignorar.</p></article>
+  </div>
+</div></section>
+
+<section id="teste"><div class="wrap">
+  <h2>Teste agora</h2>
+  <p class="lead">Escreva algo, inicie a invasão e veja o texto continuar aqui depois da restauração.</p>
+  <form onsubmit="return false">
+    <label for="n">Nome</label><input id="n" placeholder="Seu nome">
+    <label for="m">Mensagem</label><textarea id="m" rows="3" placeholder="Seu texto sobrevive à abdução"></textarea>
+    <div class="row"><button class="btn s" type="button" onclick="AlienTheme.activate()">INICIAR INVASÃO</button><button class="btn s o" type="button" onclick="AlienTheme.deactivate()">VOLTAR AO TEMA CLARO</button></div>
+  </form>
+</div></section>
+
+<section id="builder"><div class="wrap">
+  <h2>Alien Theme Builder</h2>
+  <p class="lead">Ajuste cores, tempos, textos e o botão flutuante com pré-visualização em tempo real. Depois gere o código, copie ou exporte a configuração em JSON.</p>
+  <p><a class="btn s" href="builder.html">ABRIR O ALIEN THEME BUILDER</a></p>
+</div></section>
+
+<section id="instalar"><div class="wrap">
+  <h2>Instalação</h2>
+  <ol>
+    <li>Publique esta pasta no GitHub Pages.</li>
+    <li>Gere a configuração no Builder ou escreva à mão.</li>
+    <li>Cole as duas linhas abaixo no HTML do seu site. A configuração vem antes do script.</li>
+  </ol>
+<pre id="c1">&lt;script&gt;
+  window.AlienThemeConfig = { primaryColor: "#00AFFF", position: "bottom-right", soundEnabled: false };
+&lt;/script&gt;
+&lt;script src="https://SEU-USUARIO.github.io/alien-invasion/js/alien-theme.js" defer&gt;&lt;/script&gt;<button class="btn cp" data-copy="c1">COPIAR</button></pre>
+<pre>AlienTheme.activate();    // inicia a invasão
+AlienTheme.deactivate();  // volta ao tema claro
+AlienTheme.cancel();      // interrompe (ou tecle ESC)
+document.addEventListener('alien-theme-change', e =&gt; console.log(e.detail));</pre>
+</div></section>
+</main>
+
+<footer><div class="wrap">Desenvolvido por <a href="https://eliseuangelos.github.io/">Eliseu Fernandes Laurindo</a> · <a href="https://github.com/eliseuangelos">GitHub</a></div></footer>
+
+<script>
+window.AlienThemeConfig = { primaryColor: "#00AFFF", secondaryColor: "#00F0FF", position: "bottom-right", soundEnabled: false };
+</script>
+<script src="js/demo.js"></script>
+<script src="js/alien-theme.js" defer></script>
+</body>
+</html>

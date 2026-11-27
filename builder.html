@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ALIEN THEME BUILDER — ALIEN INVASION</title>
+<link rel="icon" href="assets/icons/alien.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/builder.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 3C17 3 9 17 11 34c1.6 12 9.5 25 21 27 11.5-2 19.4-15 21-27C55 17 47 3 32 3z" fill="currentColor"/><path d="M15 30c7-3 15 2 16 10-9 1-17-3-16-10zM49 30c-7-3-15 2-16 10 9 1 17-3 16-10z" fill="#000"/></svg>
+    <span><b>ALIEN THEME BUILDER</b><small>The Alien Theme Experience</small></span></a>
+  <div class="acts">
+    <button id="gen" class="pri">GERAR CÓDIGO</button><button id="copy">COPIAR CÓDIGO</button>
+    <button id="json">EXPORTAR CONFIGURAÇÃO JSON</button><button id="reset">RESTAURAR PADRÃO</button>
+  </div>
+</header>
+<div class="wrap">
+  <aside id="panel" aria-label="Controles de personalização"></aside>
+  <main>
+    <div class="bar">
+      <button id="tInv">Testar invasão alienígena</button><button id="tLight">Testar retorno ao tema claro</button>
+      <span id="st" role="status" aria-live="polite"></span>
+    </div>
+    <iframe id="pv" title="Pré-visualização de um site com o tema alienígena"></iframe>
+    <section id="out" hidden>
+      <h2>Código de incorporação</h2>
+      <label><span>URL do alien-theme.js (hospedado no seu GitHub Pages)</span><input id="src"></label>
+      <pre id="code" tabindex="0"></pre>
+    </section>
+  </main>
+</div>
+<footer>Desenvolvido por <a href="https://eliseuangelos.github.io/">Eliseu Fernandes Laurindo</a> · <a href="https://github.com/eliseuangelos">GitHub</a></footer>
+
+<script src="js/alien-builder.js"></script>
+</body>
+</html>
