@@ -1,0 +1,6 @@
+/*! ALIEN INVASION — The Alien Theme Experience | alien-theme.js v1.0.0
+ *  Desenvolvido por Eliseu Fernandes Laurindo — https://eliseuangelos.github.io/ */
+(() => {
+'use strict';
+if (window.AlienTheme) return;
+
